@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo</title>
+    <link rel="stylesheet" href="todo.css" />
+  </head>
+  <body>
+    <div class="loading">loading</div>
+    <div class="sidebar">
+      <div class="sidebar-title">React</div>
+      <div class="sidebar-item">
+        React<br />
+        <a
+          href="https://github.com/tastejs/todomvc/tree/gh-pages/examples/react"
+          target="_blank"
+          >Source</a
+        >
+      </div>
+      <div class="sidebar-item">
+        TypeScript + React<br />
+        <a
+          href="https://todomvc.com/examples/typescript-react/#/"
+          target="_blank"
+          >Demo</a
+        >,
+        <a
+          href="https://github.com/tastejs/todomvc/tree/gh-pages/examples/typescript-react"
+          target="_blank"
+          >Source</a
+        >
+      </div>
+
+      <div class="about">
+        "React is a JavaScript library for creating user interfaces. Its core
+        principles are declarative code, efficiency, and flexibility. Simply
+        specify what your component looks like and React will keep it up-to-date
+        when the underlying data changes."
+      </div>
+      <div class="author">
+        <a href="https://legacy.reactjs.org/" target="_blank">React</a>
+      </div>
+
+      <div class="sidebar-title">Official Resources</div>
+      <ul class="sidebar-list">
+        <li>
+          <a href="https://react.dev/learn" target="_blank">Quick Start</a>
+        </li>
+        <li>
+          <a href="https://react.dev/reference/react" target="_blank"
+            >API Reference</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://petehuntsposts.quora.com/React-Under-the-Hood"
+            target="_blank"
+            >Philosophy</a
+          >
+        </li>
+        <li>
+          <a href="https://react.dev/community" target="_blank"
+            >React Community</a
+          >
+        </li>
+      </ul>
+
+      <div class="sidebar-title">Community</div>
+      <ul class="sidebar-list">
+        <li>
+          <a
+            href="https://stackoverflow.com/questions/tagged/reactjs"
+            target="_blank"
+            >ReactJS on Stack Overflow</a
+          >
+        </li>
+      </ul>
+    </div>
+
+    <div class="main-content">
+      <h1>todos</h1>
+
+      <div class="todoapp">
+        <div class="todo-header">
+          <span class="toggle-all" style="display: none">❯</span>
+          <input
+            class="new-todo"
+            placeholder="What needs to be done?"
+            autofocus
+          />
+        </div>
+
+        <div class="main-section">
+          <div class="todo-list"></div>
+        </div>
+
+        <div class="todo-footer">
+          <span class="todo-count"
+            ><strong id="count">0</strong> works left</span
+          >
+          <div class="filters">
+            <span id="filter-all" class="selected">All</span>
+            <span id="filter-active">Active</span>
+            <span id="filter-completed">Completed</span>
+          </div>
+          <button class="clear-completed" id="clear-completed-btn">
+            Clear completed
+          </button>
+
+          <button class="clear-completed" id="logout-btn">Logout</button>
+        </div>
+      </div>
+
+      <script src="todo.js"></script>
+
+      <div class="info">
+        <p>Double-click to edit a todo</p>
+        <p>Created by the TodoMVC Team</p>
+        <p>Part of TodoMVC</p>
+      </div>
+    </div>
+  </body>
+</html>
